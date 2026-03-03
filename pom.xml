@@ -27,7 +27,7 @@
     </parent>
     <groupId>org.apache.sedona</groupId>
     <artifactId>sedona-parent</artifactId>
-    <version>1.8.1</version>
+    <version>1.8.1.1-4.3.0-0</version>
     <packaging>pom</packaging>
     <name>sedona-parent</name>
     <url>http://sedona.apache.org/</url>
@@ -70,7 +70,7 @@
 
         <cdm.version>5.4.2</cdm.version>
         <geotools.version>33.1</geotools.version>
-        <hadoop.version>3.2.4</hadoop.version>
+        <hadoop.version>3.3.6</hadoop.version>
         <jackson.version>2.13.4</jackson.version>
         <jts.version>1.20.0</jts.version>
         <jts2geojson.version>0.16.1</jts2geojson.version>
@@ -728,7 +728,7 @@
                 </property>
             </activation>
             <properties>
-                <spark.version>3.5.0</spark.version>
+                <spark.version>3.5.4</spark.version>
                 <spark.compat.version>3.5</spark.compat.version>
                 <log4j.version>2.20.0</log4j.version>
                 <!-- Skip deploying parent module. it will be deployed with sedona-spark-3.4 -->
