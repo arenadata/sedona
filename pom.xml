@@ -84,6 +84,7 @@
         <scala.compat.version>2.12</scala.compat.version>
         <spark.version>3.4.0</spark.version>
         <spark.compat.version>3.4</spark.compat.version>
+        <iceberg.version>1.10.1</iceberg.version>
         <spark.major.version>3</spark.major.version>
         <log4j.version>2.19.0</log4j.version>
         <graphframes.version>0.10.0</graphframes.version>
