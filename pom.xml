@@ -70,8 +70,8 @@
 
         <cdm.version>5.4.2</cdm.version>
         <geotools.version>33.1</geotools.version>
-        <hadoop.version>3.3.6</hadoop.version>
-        <jackson.version>2.13.4</jackson.version>
+        <hadoop.version>3.4.3.1-4.3.0-1</hadoop.version>
+        <jackson.version>2.18.6</jackson.version>
         <jts.version>1.20.0</jts.version>
         <jts2geojson.version>0.16.1</jts2geojson.version>
         <spatial4j.version>0.8</spatial4j.version>
@@ -84,14 +84,14 @@
         <scala.compat.version>2.12</scala.compat.version>
         <spark.version>3.4.0</spark.version>
         <spark.compat.version>3.4</spark.compat.version>
-        <iceberg.version>1.10.1</iceberg.version>
+        <iceberg.version>1.10.1.1-4.3.0-1</iceberg.version>
         <spark.major.version>3</spark.major.version>
         <log4j.version>2.19.0</log4j.version>
         <graphframes.version>0.10.0</graphframes.version>
         <flink.version>1.19.0</flink.version>
         <slf4j.version>1.7.36</slf4j.version>
         <googles2.version>20250620-rc1</googles2.version>
-        <guava.version>33.4.7-jre</guava.version>
+        <guava.version>33.5.0-jre</guava.version>
         <uberh3.version>4.1.1</uberh3.version>
         <scalatest.version>3.1.1</scalatest.version>
         <scala-collection-compat.version>2.5.0</scala-collection-compat.version>
@@ -381,7 +381,7 @@
             <dependency>
                 <groupId>org.datasyslab</groupId>
                 <artifactId>campskeleton</artifactId>
-                <version>0.0.2-20251014</version>
+                <version>0.0.2-20260118</version>
             </dependency>
         </dependencies>
     </dependencyManagement>
@@ -643,7 +643,7 @@
                 </executions>
                 <configuration>
                     <additionalparam>-Xdoclint:none</additionalparam>
-                    <excludePackageNames>org.apache.spark.sql.execution.datasources.geoparquet.internal</excludePackageNames>
+                    <excludePackageNames>org.apache.spark.sql.execution.datasources.geoparquet.internal:org.apache.sedona.spark.iceberg</excludePackageNames>
                 </configuration>
             </plugin>
             <plugin>
@@ -729,9 +729,9 @@
                 </property>
             </activation>
             <properties>
-                <spark.version>3.5.4</spark.version>
+                <spark.version>3.5.4.4-4.3.0-1</spark.version>
                 <spark.compat.version>3.5</spark.compat.version>
-                <log4j.version>2.20.0</log4j.version>
+                <log4j.version>2.25.3</log4j.version>
                 <!-- Skip deploying parent module. it will be deployed with sedona-spark-3.4 -->
                 <skip.deploy.common.modules>true</skip.deploy.common.modules>
             </properties>
@@ -769,7 +769,7 @@
                 <activeByDefault>false</activeByDefault>
             </activation>
             <properties>
-                <scala.version>2.13.12</scala.version>
+                <scala.version>2.13.15</scala.version>
                 <scala.compat.version>2.13</scala.compat.version>
                 <scaladoc.arg>-no-java-comments</scaladoc.arg>
                 <!-- Skip deploying parent module for Scala 2.13 profile, it will be deployed with 2.12 -->
