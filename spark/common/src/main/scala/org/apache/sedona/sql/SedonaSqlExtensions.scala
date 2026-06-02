@@ -19,6 +19,7 @@
 package org.apache.sedona.sql
 
 import org.apache.sedona.spark.SedonaContext
+import org.apache.sedona.sql.iceberg.AddGeometryFieldMetadata
 import org.apache.spark.SparkContext
 import org.apache.spark.sql.SparkSessionExtensions
 import org.apache.spark.sql.parser.ParserFactory
@@ -35,6 +36,9 @@ class SedonaSqlExtensions extends (SparkSessionExtensions => Unit) {
       SedonaContext.create(spark)
       _ => ()
     })
+
+    // Inject rule to mark geometry fields with metadata for Iceberg SPI
+    e.injectResolutionRule(_ => AddGeometryFieldMetadata)
 
     // Inject Sedona SQL parser
     if (enableParser) {
